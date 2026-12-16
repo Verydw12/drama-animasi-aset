@@ -755,10 +755,7 @@
    "bingung_paket_salah": "rt_bingung_paket_salah.png",
    "memegang_karung": "rt_memegang_karung.png",
    "karung_diam_netral": "rt_karung_diam.png#0",
-   "karung_diam_bicara_1": "rt_karung_diam.png#1",
    "karung_diam_kedip": "rt_karung_diam.png#2",
-   "karung_diam_bicara_2": "rt_karung_diam.png#3",
-   "karung_diam_bicara_3": "rt_karung_diam.png#4",
    "karung_diam_netral_2": "rt_karung_diam.png#5",
    "jalan_karung_01": "rt_jalan_karung.png#0",
    "jalan_karung_02": "rt_jalan_karung.png#1",
@@ -771,7 +768,10 @@
    "karung_miring_tegang": "rt_karung_reaksi.png#2",
    "karung_tegas": "rt_karung_reaksi.png#3",
    "karung_melotot": "rt_karung_reaksi.png#4",
-   "karung_tegang": "rt_karung_reaksi.png#5"
+   "karung_tegang": "rt_karung_reaksi.png#5",
+   "karung_diam_menoleh": "rt_karung_diam.png#1",
+   "karung_diam_netral_3": "rt_karung_diam.png#3",
+   "karung_diam_netral_4": "rt_karung_diam.png#4"
   },
   "pasangan_mulut": [
    [
@@ -900,7 +900,11 @@
    "rt_jalan_karung.png#3",
    "rt_jalan_karung.png#4",
    "rt_jalan_karung.png#5"
-  ]
+  ],
+  "kedip_karung": {
+   "terbuka": "rt_karung_diam.png#0",
+   "tertutup": "rt_karung_diam.png#2"
+  }
  },
  "nayla": {
   "nama": "Nayla",
