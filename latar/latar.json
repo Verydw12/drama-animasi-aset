@@ -1,0 +1,62 @@
+{
+ "teras_siang": {
+  "file": "latar_teras_siang.jpg",
+  "horizon": 0.384,
+  "lantai_dekat_pintu": 0.585,
+  "isi": "pintu kayu, 2 kursi rotan + meja kecil, pagar dan gerbang di kiri"
+ },
+ "teras_malam": {
+  "file": "latar_teras_malam.jpg",
+  "horizon": 0.351,
+  "lantai_dekat_pintu": 0.55,
+  "isi": "lampu bohlam, kursi rotan di kiri, pintu tengah, obat nyamuk, halaman gelap di kanan"
+ },
+ "ruangtamu_siang": {
+  "file": "latar_ruangtamu_siang.jpg",
+  "horizon": 0.398,
+  "lantai_dekat_pintu": 0.555,
+  "isi": "sofa batik + meja, lemari kaca, TV, foto keluarga, kaligrafi, pintu depan"
+ },
+ "ruangtamu_malam": {
+  "file": "latar_ruangtamu_malam.jpg",
+  "horizon": 0.405,
+  "lantai_dekat_pintu": 0.555,
+  "isi": "sama dengan siang, lampu neon, gorden tertutup"
+ },
+ "dapur_siang": {
+  "file": "latar_dapur_siang.jpg",
+  "horizon": 0.363,
+  "lantai_dekat_pintu": 0.565,
+  "isi": "kompor gas + tabung hijau, bak cuci, dispenser, pintu belakang terbuka"
+ },
+ "dapur_malam": {
+  "file": "latar_dapur_malam.jpg",
+  "horizon": 0.376,
+  "lantai_dekat_pintu": 0.585,
+  "isi": "sama, bohlam gantung, jendela gelap, pintu tertutup"
+ },
+ "gang_siang": {
+  "file": "latar_gang_siang.jpg",
+  "horizon": 0.47,
+  "lantai_dekat_pintu": 0.63,
+  "isi": "gang kampung lurus, rumah warna-warni, bendera merah putih, sepeda"
+ },
+ "gang_malam": {
+  "file": "latar_gang_malam.jpg",
+  "horizon": 0.5,
+  "lantai_dekat_pintu": 0.66,
+  "isi": "gang malam, lampu jalan"
+ },
+ "warung_siang": {
+  "file": "latar_warung_siang.jpg",
+  "horizon": 0.43,
+  "lantai_dekat_pintu": 0.68,
+  "isi": "warung kelontong, bangku kayu kanan, galon dan gas kiri"
+ },
+ "warung_malam": {
+  "file": "latar_warung_malam.jpg",
+  "horizon": 0.45,
+  "lantai_dekat_pintu": 0.7,
+  "isi": "warung malam dengan bohlam, krat minuman, bangku kayu"
+ }
+}
