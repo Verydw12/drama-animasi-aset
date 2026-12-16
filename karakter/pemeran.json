@@ -65,7 +65,19 @@
    "sarah_jalan.png#3": 457,
    "sarah_jalan.png#4": 451,
    "sarah_jalan.png#5": 447,
-   "sarah_kepala.png": 353
+   "sarah_kepala.png": 353,
+   "sarah_set_cemas.png#0": 640,
+   "sarah_set_cemas.png#1": 640,
+   "sarah_set_cemas.png#2": 640,
+   "sarah_set_cemas.png#3": 640,
+   "sarah_set_dada.png#0": 640,
+   "sarah_set_dada.png#1": 640,
+   "sarah_set_dada.png#2": 640,
+   "sarah_set_dada.png#3": 640,
+   "sarah_set_berpikir.png#0": 640,
+   "sarah_set_berpikir.png#1": 640,
+   "sarah_set_berpikir.png#2": 640,
+   "sarah_set_berpikir.png#3": 640
   },
   "set_bicara": [
    "sarah_talk.png#0",
@@ -121,6 +133,24 @@
     "setengah": "sarah_set_pura_sedih.png#1",
     "lebar": "sarah_set_pura_sedih.png#2",
     "kedip": "sarah_set_pura_sedih.png#3"
+   },
+   "cemas": {
+    "tutup": "sarah_set_cemas.png#0",
+    "setengah": "sarah_set_cemas.png#1",
+    "lebar": "sarah_set_cemas.png#2",
+    "kedip": "sarah_set_cemas.png#3"
+   },
+   "dada": {
+    "tutup": "sarah_set_dada.png#0",
+    "setengah": "sarah_set_dada.png#1",
+    "lebar": "sarah_set_dada.png#2",
+    "kedip": "sarah_set_dada.png#3"
+   },
+   "berpikir": {
+    "tutup": "sarah_set_berpikir.png#0",
+    "setengah": "sarah_set_berpikir.png#1",
+    "lebar": "sarah_set_berpikir.png#2",
+    "kedip": "sarah_set_berpikir.png#3"
    }
   }
  },
@@ -295,7 +325,11 @@
    "dimas_jalan.png#3": 562,
    "dimas_jalan.png#4": 545,
    "dimas_jalan.png#5": 552,
-   "dimas_kepala.png": 356
+   "dimas_kepala.png": 356,
+   "dimas_set_menunjuk_atas.png#0": 640,
+   "dimas_set_menunjuk_atas.png#1": 640,
+   "dimas_set_menunjuk_atas.png#2": 640,
+   "dimas_set_menunjuk_atas.png#3": 640
   },
   "bust": [
    "dimas_bust_bingung_tanya.png",
@@ -348,6 +382,14 @@
     "F_V": "dimas_kepala_panik.png#5",
     "L_TH": "dimas_kepala_panik.png#6",
     "UH_ER": "dimas_kepala_panik.png#7"
+   }
+  },
+  "set_pose": {
+   "menunjuk_atas": {
+    "tutup": "dimas_set_menunjuk_atas.png#0",
+    "setengah": "dimas_set_menunjuk_atas.png#1",
+    "lebar": "dimas_set_menunjuk_atas.png#2",
+    "kedip": "dimas_set_menunjuk_atas.png#3"
    }
   }
  },
@@ -521,7 +563,11 @@
    "harjo_jalan.png#3": 577,
    "harjo_jalan.png#4": 554,
    "harjo_jalan.png#5": 556,
-   "harjo_kepala.png": 349
+   "harjo_kepala.png": 349,
+   "harjo_set_dada.png#0": 640,
+   "harjo_set_dada.png#1": 640,
+   "harjo_set_dada.png#2": 640,
+   "harjo_set_dada.png#3": 640
   },
   "jalan": [
    "harjo_jalan.png#0",
@@ -557,6 +603,14 @@
    "terbuka": "harjo_kedip.png#0",
    "setengah": "harjo_kedip.png#1",
    "tertutup": "harjo_kedip.png#2"
+  },
+  "set_pose": {
+   "dada": {
+    "tutup": "harjo_set_dada.png#0",
+    "setengah": "harjo_set_dada.png#1",
+    "lebar": "harjo_set_dada.png#2",
+    "kedip": "harjo_set_dada.png#3"
+   }
   }
  },
  "yati": {
@@ -649,7 +703,11 @@
    "yati_jalan.png#3": 509,
    "yati_jalan.png#4": 490,
    "yati_jalan.png#5": 492,
-   "yati_kepala.png": 261
+   "yati_kepala.png": 261,
+   "yati_set_takut.png#0": 640,
+   "yati_set_takut.png#1": 640,
+   "yati_set_takut.png#2": 640,
+   "yati_set_takut.png#3": 640
   },
   "bust": [
    "yati_bust_bingung_tanya.png",
@@ -707,6 +765,14 @@
    "terbuka": "yati_kedip.png#0",
    "setengah": "yati_kedip.png#1",
    "tertutup": "yati_kedip.png#2"
+  },
+  "set_pose": {
+   "takut": {
+    "tutup": "yati_set_takut.png#0",
+    "setengah": "yati_set_takut.png#1",
+    "lebar": "yati_set_takut.png#2",
+    "kedip": "yati_set_takut.png#3"
+   }
   }
  },
  "rt": {
@@ -839,7 +905,11 @@
    "rt_karung_reaksi.png#2": 226,
    "rt_karung_reaksi.png#3": 229,
    "rt_karung_reaksi.png#4": 229,
-   "rt_karung_reaksi.png#5": 229
+   "rt_karung_reaksi.png#5": 229,
+   "rt_set_menjelaskan.png#0": 640,
+   "rt_set_menjelaskan.png#1": 640,
+   "rt_set_menjelaskan.png#2": 640,
+   "rt_set_menjelaskan.png#3": 640
   },
   "bust": [
    "rt_bust_angkat_tangan.png",
@@ -904,6 +974,14 @@
   "kedip_karung": {
    "terbuka": "rt_karung_diam.png#0",
    "tertutup": "rt_karung_diam.png#2"
+  },
+  "set_pose": {
+   "menjelaskan": {
+    "tutup": "rt_set_menjelaskan.png#0",
+    "setengah": "rt_set_menjelaskan.png#1",
+    "lebar": "rt_set_menjelaskan.png#2",
+    "kedip": "rt_set_menjelaskan.png#3"
+   }
   }
  },
  "nayla": {
