@@ -58,5 +58,27 @@
   "horizon": 0.45,
   "lantai_dekat_pintu": 0.7,
   "isi": "warung malam dengan bohlam, krat minuman, bangku kayu"
+ },
+ "16x9": {
+  "latar_gang_rumahkosong_malam.jpg": {
+   "horizon": 0.56,
+   "isi": "gang malam, rumah kosong rusak di kiri, jalan lurus ke belakang"
+  },
+  "latar_rumahkosong_depan_malam.jpg": {
+   "horizon": 0.47,
+   "isi": "rumah kosong tampak depan, pintu bergembok, pagar besi berkarat kiri"
+  },
+  "latar_kamar_jendela_malam.jpg": {
+   "horizon": 0.5,
+   "isi": "kamar lantai atas, jendela terbuka menghadap rumah kosong, meja belajar kiri, kasur kanan bawah"
+  },
+  "latar_rumahkosong_dalam.jpg": {
+   "horizon": 0.5,
+   "isi": "ruang dalam rumah kosong, plafon jebol, sarang laba-laba"
+  },
+  "latar_lorong_rumahkosong.jpg": {
+   "horizon": 0.5,
+   "isi": "lorong gelap rumah kosong, pintu di ujung"
+  }
  }
 }

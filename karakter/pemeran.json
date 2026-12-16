@@ -1189,5 +1189,17 @@
    "bebek_jalan.png#7"
   ],
   "catatan": "hewan (bukan pemeran), menghadap kanan; 'jelmaan hantu cekik' di genteng. bebek_jalan 8 frame, bebek_pose skala sama dengan jalan."
+ },
+ "figuran": {
+  "nama": "Warga figuran (tanpa nama, tanpa suara)",
+  "skala": 1.0,
+  "sprite": {
+   "bapak_peci_sarung": "warga_figuran.png#0",
+   "pemuda_hoodie_belakang": "warga_figuran.png#1",
+   "ibu_jilbab_lipat_tangan": "warga_figuran.png#2",
+   "pria_kemeja_belakang_menunjuk": "warga_figuran.png#3",
+   "kakek_sarung": "warga_figuran.png#4"
+  },
+  "catatan": "warna gelap (malam). #1 dan #3 tampak belakang, cocok untuk warga yang menatap rumah. Tidak bicara, tidak berkedip."
  }
 }
