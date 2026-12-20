@@ -1209,18 +1209,30 @@
   "sprite": {
    "depan": "bima_depan.png",
    "miring": "bima_miring.png",
+   "pose_bertanya_kaget": "bima_pose_bertanya_kaget.png",
+   "pose_menjelaskan": "bima_pose_menjelaskan.png",
+   "pose_menunjuk": "bima_pose_menunjuk.png",
+   "pose_netral": "bima_pose_netral.png",
+   "pose_senyum_miring": "bima_pose_senyum_miring.png",
+   "pose_tangan_pinggang": "bima_pose_tangan_pinggang.png",
    "samping": "bima_samping.png"
   },
   "wajah": {
+   "bicara_kaget": "bima_wajah_bicara_kaget.png",
+   "bicara_miring": "bima_wajah_bicara_miring.png",
+   "bicara_senyum": "bima_wajah_bicara_senyum.png",
    "bingung": "bima_wajah_bingung.png",
    "kaget": "bima_wajah_kaget.png",
    "khawatir": "bima_wajah_khawatir.png",
+   "memelas": "bima_wajah_memelas.png",
    "menggoda": "bima_wajah_menggoda.png",
+   "senyum_gigi": "bima_wajah_senyum_gigi.png",
    "senyum_lebar": "bima_wajah_senyum_lebar.png",
+   "senyum_miring": "bima_wajah_senyum_miring.png",
    "serius": "bima_wajah_serius.png",
    "tertawa": "bima_wajah_tertawa.png"
   },
-  "catatan": "pria gemuk, jaket abu-abu, kaos navy, jeans, sepatu putih; 7 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+  "catatan": "pria gemuk, jaket abu-abu, kaos navy, jeans, sepatu putih; 7 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
  },
  "arga": {
   "nama": "Arga",
@@ -1229,18 +1241,30 @@
   "sprite": {
    "depan": "arga_depan.png",
    "miring": "arga_miring.png",
+   "pose_kaget": "arga_pose_kaget.png",
+   "pose_kaget_bicara": "arga_pose_kaget_bicara.png",
+   "pose_menjelaskan": "arga_pose_menjelaskan.png",
+   "pose_netral": "arga_pose_netral.png",
+   "pose_sedih": "arga_pose_sedih.png",
+   "pose_tangan_dada_bicara": "arga_pose_tangan_dada_bicara.png",
    "samping": "arga_samping.png"
   },
   "wajah": {
    "berpikir": "arga_wajah_berpikir.png",
+   "bicara_kaget": "arga_wajah_bicara_kaget.png",
+   "bicara_netral": "arga_wajah_bicara_netral.png",
+   "bicara_sedih": "arga_wajah_bicara_sedih.png",
    "bingung": "arga_wajah_bingung.png",
    "kaget": "arga_wajah_kaget.png",
+   "kaget_tutup": "arga_wajah_kaget_tutup.png",
    "kecewa": "arga_wajah_kecewa.png",
    "netral": "arga_wajah_netral.png",
+   "netral_tutup": "arga_wajah_netral_tutup.png",
    "sedih": "arga_wajah_sedih.png",
+   "sedih_tutup": "arga_wajah_sedih_tutup.png",
    "senyum": "arga_wajah_senyum.png"
   },
-  "catatan": "pria ramping, kemeja linen krem, celana cokelat, sepatu kulit; 7 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+  "catatan": "pria ramping, kemeja linen krem, celana cokelat, sepatu kulit; 7 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
  },
  "sari": {
   "nama": "Bu Sari",
@@ -1273,18 +1297,30 @@
   "sprite": {
    "depan": "naya_depan.png",
    "miring": "naya_miring.png",
+   "pose_menjelaskan": "naya_pose_menjelaskan.png",
+   "pose_tangan_bertaut_sedih": "naya_pose_tangan_bertaut_sedih.png",
+   "pose_tangan_bertaut_tenang": "naya_pose_tangan_bertaut_tenang.png",
+   "pose_tangan_dada_haru": "naya_pose_tangan_dada_haru.png",
+   "pose_tangan_dada_sedih": "naya_pose_tangan_dada_sedih.png",
+   "pose_tas_netral": "naya_pose_tas_netral.png",
    "samping": "naya_samping.png"
   },
   "wajah": {
+   "bicara_heran": "naya_wajah_bicara_heran.png",
+   "bicara_sedih": "naya_wajah_bicara_sedih.png",
+   "bicara_senyum": "naya_wajah_bicara_senyum.png",
    "kaget": "naya_wajah_kaget.png",
    "malu": "naya_wajah_malu.png",
    "menangis": "naya_wajah_menangis.png",
    "menyesal": "naya_wajah_menyesal.png",
    "penuh_harap": "naya_wajah_penuh_harap.png",
    "sedih": "naya_wajah_sedih.png",
+   "sedih_alis": "naya_wajah_sedih_alis.png",
    "senyum_gugup": "naya_wajah_senyum_gugup.png",
-   "senyum_percaya_diri": "naya_wajah_senyum_percaya_diri.png"
+   "senyum_percaya_diri": "naya_wajah_senyum_percaya_diri.png",
+   "senyum_tipis": "naya_wajah_senyum_tipis.png",
+   "tenang": "naya_wajah_tenang.png"
   },
-  "catatan": "perempuan blazer krem, hijab mauve, tas cokelat, celana cokelat; 8 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+  "catatan": "perempuan blazer krem, hijab mauve, tas cokelat, celana cokelat; 8 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
  }
 }

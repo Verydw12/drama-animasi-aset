@@ -79,6 +79,26 @@
   "latar_lorong_rumahkosong.jpg": {
    "horizon": 0.5,
    "isi": "lorong gelap rumah kosong, pintu di ujung"
+  },
+  "latar_restoran_mewah_malam.jpg": {
+   "horizon": 0.58,
+   "isi": "restoran fine dining mewah malam, lampu kristal, meja bundar taplak putih di tengah, jendela kota malam kanan"
+  },
+  "latar_restoran_modern_malam.jpg": {
+   "horizon": 0.6,
+   "isi": "restoran modern malam, lampu rotan, meja bundar kecil di tengah, jendela taman dan kota malam"
+  },
+  "latar_kafe_siang.jpg": {
+   "horizon": 0.62,
+   "isi": "kafe hangat siang, jendela besar kiri, meja kayu bundar kecil dua kursi di tengah, konter dan etalase roti kanan"
+  },
+  "latar_bengkel_motor.jpg": {
+   "horizon": 0.62,
+   "isi": "bengkel motor kampung, meja kerja kiri, motor kanan, ban bekas, pintu terbuka ke jalan kanan"
+  },
+  "latar_kamar_kos_sore.jpg": {
+   "horizon": 0.58,
+   "isi": "kamar kos sederhana sore, kasur kiri, jendela jalusi, lemari kayu, kipas, meja belajar kanan, sajadah di lantai"
   }
  }
 }
