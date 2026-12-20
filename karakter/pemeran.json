@@ -1228,7 +1228,9 @@
    "depan_05": "bima_depan6.png#4",
    "jalan_06": "bima_jalan.png#5",
    "depan_06": "bima_depan6.png#5",
-   "pose_tangan_saku": "bima_pose_tangan_saku.png"
+   "pose_tangan_saku": "bima_pose_tangan_saku.png",
+   "pose_duduk_bicara": "bima_pose_duduk_bicara.png",
+   "pose_duduk_santai": "bima_pose_duduk_santai.png"
   },
   "wajah": {
    "bicara_kaget": "bima_wajah_bicara_kaget.png",
@@ -1256,7 +1258,8 @@
    "setengah": "bima_kedip.png#1",
    "tertutup": "bima_kedip.png#2",
    "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
-  }
+  },
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_santai=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
  },
  "arga": {
   "nama": "Arga",
@@ -1286,7 +1289,9 @@
    "depan_06": "arga_depan6.png#5",
    "pose_tangan_bersilang": "arga_pose_tangan_bersilang.png",
    "pose_tangan_kerah": "arga_pose_tangan_kerah.png",
-   "pose_tegak": "arga_pose_tegak.png"
+   "pose_tegak": "arga_pose_tegak.png",
+   "pose_duduk_bicara": "arga_pose_duduk_bicara.png",
+   "pose_duduk_mendengar": "arga_pose_duduk_mendengar.png"
   },
   "wajah": {
    "berpikir": "arga_wajah_berpikir.png",
@@ -1314,7 +1319,8 @@
    "setengah": "arga_kedip.png#1",
    "tertutup": "arga_kedip.png#2",
    "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
-  }
+  },
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_mendengar=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1344,7 +1350,9 @@
    "depan_06": "naya_depan6.png#5",
    "pose_berpikir": "naya_pose_berpikir.png",
    "pose_tangan_bertaut": "naya_pose_tangan_bertaut.png",
-   "pose_tas": "naya_pose_tas.png"
+   "pose_tas": "naya_pose_tas.png",
+   "pose_duduk_melamar": "naya_pose_duduk_melamar.png",
+   "pose_duduk_tenang": "naya_pose_duduk_tenang.png"
   },
   "wajah": {
    "bicara_heran": "naya_wajah_bicara_heran.png",
@@ -1373,7 +1381,8 @@
    "setengah": "naya_kedip.png#1",
    "tertutup": "naya_kedip.png#2",
    "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
-  }
+  },
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_melamar=kiri, duduk_tenang=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
  },
  "rini": {
   "nama": "Bu Rini",
@@ -1401,7 +1410,14 @@
    "depan_06": "rini_depan6.png#5",
    "pose_menjelaskan": "rini_pose_menjelaskan.png",
    "pose_tangan_bertaut": "rini_pose_tangan_bertaut.png",
-   "pose_tangan_dada": "rini_pose_tangan_dada.png"
+   "pose_tangan_dada": "rini_pose_tangan_dada.png",
+   "pose_cemas_tangan_bertaut": "rini_pose_cemas_tangan_bertaut.png",
+   "pose_mempersilakan": "rini_pose_mempersilakan.png",
+   "pose_menjelaskan_tangan": "rini_pose_menjelaskan_tangan.png",
+   "pose_tangan_dada_ibu": "rini_pose_tangan_dada_ibu.png",
+   "pose_tangan_terbuka_memohon": "rini_pose_tangan_terbuka_memohon.png",
+   "jalan_samping_1": "rini_jalan_samping_1.png",
+   "jalan_samping_2": "rini_jalan_samping_2.png"
   },
   "wajah": {
    "cemas": "rini_wajah_cemas.png",
@@ -1424,5 +1440,15 @@
    "tertutup": "rini_kedip.png#2",
    "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
   }
+ },
+ "kotak_cincin": {
+  "nama": "Kotak cincin lamaran (properti kunci)",
+  "skala": 1.0,
+  "sprite": {
+   "tutup": "properti_kotak_cincin_tutup.png",
+   "miring": "properti_kotak_cincin_miring.png",
+   "buka_cincin": "properti_kotak_cincin_buka_cincin.png"
+  },
+  "catatan": "Lebar 520 px (bukan canvas 832x1248). Untuk inset close-up pakai adegan/adegan_cincin_buka_closeup.jpg, adegan_cincin_tutup_meja_tangan.jpg, adegan_cincin_dibuka_tangan.jpg."
  }
 }
