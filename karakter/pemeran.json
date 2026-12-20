@@ -1227,7 +1227,8 @@
    "jalan_05": "bima_jalan.png#4",
    "depan_05": "bima_depan6.png#4",
    "jalan_06": "bima_jalan.png#5",
-   "depan_06": "bima_depan6.png#5"
+   "depan_06": "bima_depan6.png#5",
+   "pose_tangan_saku": "bima_pose_tangan_saku.png"
   },
   "wajah": {
    "bicara_kaget": "bima_wajah_bicara_kaget.png",
@@ -1242,11 +1243,20 @@
    "senyum_lebar": "bima_wajah_senyum_lebar.png",
    "senyum_miring": "bima_wajah_senyum_miring.png",
    "serius": "bima_wajah_serius.png",
-   "tertawa": "bima_wajah_tertawa.png"
+   "tertawa": "bima_wajah_tertawa.png",
+   "kedip_terbuka": "bima_wajah_kedip_terbuka.png",
+   "kedip_setengah": "bima_wajah_kedip_setengah.png",
+   "kedip_tertutup": "bima_wajah_kedip_tertutup.png"
   },
   "catatan": "pria gemuk, jaket abu-abu, kaos navy, jeans, sepatu putih; 7 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan. Skala tinggi relatif: arga 1.0, bima 0.96, naya 0.9, rini 0.88 (perkiraan, ubah sesuai selera).",
   "jalan": "jalan_01..06 menghadap KANAN (siklus 6 frame; frame 3 & 6 = posisi lewat). Pakai path/cycle di render_adegan; untuk menghadap kiri pakai flip.",
-  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus."
+  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus.",
+  "kedip": {
+   "terbuka": "bima_kedip.png#0",
+   "setengah": "bima_kedip.png#1",
+   "tertutup": "bima_kedip.png#2",
+   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+  }
  },
  "arga": {
   "nama": "Arga",
@@ -1273,7 +1283,10 @@
    "jalan_05": "arga_jalan.png#4",
    "depan_05": "arga_depan6.png#4",
    "jalan_06": "arga_jalan.png#5",
-   "depan_06": "arga_depan6.png#5"
+   "depan_06": "arga_depan6.png#5",
+   "pose_tangan_bersilang": "arga_pose_tangan_bersilang.png",
+   "pose_tangan_kerah": "arga_pose_tangan_kerah.png",
+   "pose_tegak": "arga_pose_tegak.png"
   },
   "wajah": {
    "berpikir": "arga_wajah_berpikir.png",
@@ -1288,11 +1301,20 @@
    "netral_tutup": "arga_wajah_netral_tutup.png",
    "sedih": "arga_wajah_sedih.png",
    "sedih_tutup": "arga_wajah_sedih_tutup.png",
-   "senyum": "arga_wajah_senyum.png"
+   "senyum": "arga_wajah_senyum.png",
+   "kedip_terbuka": "arga_wajah_kedip_terbuka.png",
+   "kedip_setengah": "arga_wajah_kedip_setengah.png",
+   "kedip_tertutup": "arga_wajah_kedip_tertutup.png"
   },
   "catatan": "pria ramping, kemeja linen krem, celana cokelat, sepatu kulit; 7 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan. Skala tinggi relatif: arga 1.0, bima 0.96, naya 0.9, rini 0.88 (perkiraan, ubah sesuai selera).",
   "jalan": "jalan_01..06 menghadap KANAN (siklus 6 frame; frame 3 & 6 = posisi lewat). Pakai path/cycle di render_adegan; untuk menghadap kiri pakai flip.",
-  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus."
+  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus.",
+  "kedip": {
+   "terbuka": "arga_kedip.png#0",
+   "setengah": "arga_kedip.png#1",
+   "tertutup": "arga_kedip.png#2",
+   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+  }
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1319,7 +1341,10 @@
    "jalan_05": "naya_jalan.png#4",
    "depan_05": "naya_depan6.png#4",
    "jalan_06": "naya_jalan.png#5",
-   "depan_06": "naya_depan6.png#5"
+   "depan_06": "naya_depan6.png#5",
+   "pose_berpikir": "naya_pose_berpikir.png",
+   "pose_tangan_bertaut": "naya_pose_tangan_bertaut.png",
+   "pose_tas": "naya_pose_tas.png"
   },
   "wajah": {
    "bicara_heran": "naya_wajah_bicara_heran.png",
@@ -1335,11 +1360,20 @@
    "senyum_gugup": "naya_wajah_senyum_gugup.png",
    "senyum_percaya_diri": "naya_wajah_senyum_percaya_diri.png",
    "senyum_tipis": "naya_wajah_senyum_tipis.png",
-   "tenang": "naya_wajah_tenang.png"
+   "tenang": "naya_wajah_tenang.png",
+   "kedip_terbuka": "naya_wajah_kedip_terbuka.png",
+   "kedip_setengah": "naya_wajah_kedip_setengah.png",
+   "kedip_tertutup": "naya_wajah_kedip_tertutup.png"
   },
   "catatan": "perempuan blazer krem, hijab mauve, tas cokelat, celana cokelat; 8 ekspresi wajah. Wajah 'bicara_*' (mulut terbuka) dan versi mulut tutup bisa dipakai bergantian untuk bicara kasar (buka-tutup). Belum ada kedip/jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan. Skala tinggi relatif: arga 1.0, bima 0.96, naya 0.9, rini 0.88 (perkiraan, ubah sesuai selera).",
   "jalan": "jalan_01..06 menghadap KANAN (siklus 6 frame; frame 3 & 6 = posisi lewat). Pakai path/cycle di render_adegan; untuk menghadap kiri pakai flip.",
-  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus."
+  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus.",
+  "kedip": {
+   "terbuka": "naya_kedip.png#0",
+   "setengah": "naya_kedip.png#1",
+   "tertutup": "naya_kedip.png#2",
+   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+  }
  },
  "rini": {
   "nama": "Bu Rini",
@@ -1364,7 +1398,10 @@
    "jalan_05": "rini_jalan.png#4",
    "depan_05": "rini_depan6.png#4",
    "jalan_06": "rini_jalan.png#5",
-   "depan_06": "rini_depan6.png#5"
+   "depan_06": "rini_depan6.png#5",
+   "pose_menjelaskan": "rini_pose_menjelaskan.png",
+   "pose_tangan_bertaut": "rini_pose_tangan_bertaut.png",
+   "pose_tangan_dada": "rini_pose_tangan_dada.png"
   },
   "wajah": {
    "cemas": "rini_wajah_cemas.png",
@@ -1373,10 +1410,19 @@
    "kecewa": "rini_wajah_kecewa.png",
    "sedih": "rini_wajah_sedih.png",
    "senyum": "rini_wajah_senyum.png",
-   "tenang": "rini_wajah_tenang.png"
+   "tenang": "rini_wajah_tenang.png",
+   "kedip_terbuka": "rini_wajah_kedip_terbuka.png",
+   "kedip_setengah": "rini_wajah_kedip_setengah.png",
+   "kedip_tertutup": "rini_wajah_kedip_tertutup.png"
   },
   "catatan": "ibu berhijab lilac, blus lilac, rok cokelat; 7 ekspresi wajah + 4 pose. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan. Skala tinggi relatif: arga 1.0, bima 0.96, naya 0.9, rini 0.88 (perkiraan, ubah sesuai selera).",
   "jalan": "jalan_01..06 menghadap KANAN (siklus 6 frame; frame 3 & 6 = posisi lewat). Pakai path/cycle di render_adegan; untuk menghadap kiri pakai flip.",
-  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus."
+  "depan6": "depan_01..06 = badan depan, ekspresi/mulut berbeda (tutup, senyum, bicara buka, kaget/O, bicara O, tangan menjelaskan) — pakai bergantian untuk bicara halus.",
+  "kedip": {
+   "terbuka": "rini_kedip.png#0",
+   "setengah": "rini_kedip.png#1",
+   "tertutup": "rini_kedip.png#2",
+   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+  }
  }
 }
