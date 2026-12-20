@@ -1201,5 +1201,90 @@
    "kakek_sarung": "warga_figuran.png#4"
   },
   "catatan": "warna gelap (malam). #1 dan #3 tampak belakang, cocok untuk warga yang menatap rumah. Tidak bicara, tidak berkedip."
+ },
+ "bima": {
+  "nama": "Bima",
+  "skala": 1.0,
+  "gaya": "3D realistis ala Pixar (beda dengan kartun 2D pemeran lain)",
+  "sprite": {
+   "depan": "bima_depan.png",
+   "miring": "bima_miring.png",
+   "samping": "bima_samping.png"
+  },
+  "wajah": {
+   "bingung": "bima_wajah_bingung.png",
+   "kaget": "bima_wajah_kaget.png",
+   "khawatir": "bima_wajah_khawatir.png",
+   "menggoda": "bima_wajah_menggoda.png",
+   "senyum_lebar": "bima_wajah_senyum_lebar.png",
+   "serius": "bima_wajah_serius.png",
+   "tertawa": "bima_wajah_tertawa.png"
+  },
+  "catatan": "pria gemuk, jaket abu-abu, kaos navy, jeans, sepatu putih; 7 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+ },
+ "arga": {
+  "nama": "Arga",
+  "skala": 1.0,
+  "gaya": "3D realistis ala Pixar (beda dengan kartun 2D pemeran lain)",
+  "sprite": {
+   "depan": "arga_depan.png",
+   "miring": "arga_miring.png",
+   "samping": "arga_samping.png"
+  },
+  "wajah": {
+   "berpikir": "arga_wajah_berpikir.png",
+   "bingung": "arga_wajah_bingung.png",
+   "kaget": "arga_wajah_kaget.png",
+   "kecewa": "arga_wajah_kecewa.png",
+   "netral": "arga_wajah_netral.png",
+   "sedih": "arga_wajah_sedih.png",
+   "senyum": "arga_wajah_senyum.png"
+  },
+  "catatan": "pria ramping, kemeja linen krem, celana cokelat, sepatu kulit; 7 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+ },
+ "sari": {
+  "nama": "Bu Sari",
+  "skala": 1.0,
+  "gaya": "3D realistis ala Pixar (beda dengan kartun 2D pemeran lain)",
+  "sprite": {
+   "depan": "sari_depan.png",
+   "miring": "sari_miring.png",
+   "pose_berdiri": "sari_pose_berdiri.png",
+   "pose_duduk_bicara": "sari_pose_duduk_bicara.png",
+   "pose_duduk_sofa": "sari_pose_duduk_sofa.png",
+   "pose_pegang_cangkir": "sari_pose_pegang_cangkir.png",
+   "samping": "sari_samping.png"
+  },
+  "wajah": {
+   "cemas": "sari_wajah_cemas.png",
+   "haru": "sari_wajah_haru.png",
+   "kaget": "sari_wajah_kaget.png",
+   "kecewa": "sari_wajah_kecewa.png",
+   "sedih": "sari_wajah_sedih.png",
+   "senyum": "sari_wajah_senyum.png",
+   "tenang": "sari_wajah_tenang.png"
+  },
+  "catatan": "ibu berhijab lilac, blus lilac, rok cokelat; 7 ekspresi wajah + 4 pose. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
+ },
+ "naya": {
+  "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
+  "skala": 1.0,
+  "gaya": "3D realistis ala Pixar (beda dengan kartun 2D pemeran lain)",
+  "sprite": {
+   "depan": "naya_depan.png",
+   "miring": "naya_miring.png",
+   "samping": "naya_samping.png"
+  },
+  "wajah": {
+   "kaget": "naya_wajah_kaget.png",
+   "malu": "naya_wajah_malu.png",
+   "menangis": "naya_wajah_menangis.png",
+   "menyesal": "naya_wajah_menyesal.png",
+   "penuh_harap": "naya_wajah_penuh_harap.png",
+   "sedih": "naya_wajah_sedih.png",
+   "senyum_gugup": "naya_wajah_senyum_gugup.png",
+   "senyum_percaya_diri": "naya_wajah_senyum_percaya_diri.png"
+  },
+  "catatan": "perempuan blazer krem, hijab mauve, tas cokelat, celana cokelat; 8 ekspresi wajah. Belum ada pasangan mulut buka/tutup, kedip, atau jalan. 'wajah' = potongan dada-ke-atas (bukan canvas 832x1248), pakai setengah badan + zoom kamera, jangan jadi kepala melayang. Suara ElevenLabs belum ditetapkan."
  }
 }
