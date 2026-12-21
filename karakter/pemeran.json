@@ -1230,7 +1230,31 @@
    "depan_06": "bima_depan6.png#5",
    "pose_tangan_saku": "bima_pose_tangan_saku.png",
    "pose_duduk_bicara": "bima_pose_duduk_bicara.png",
-   "pose_duduk_santai": "bima_pose_duduk_santai.png"
+   "pose_duduk_santai": "bima_pose_duduk_santai.png",
+   "jalan8_01": "bima_jalan8.png#0",
+   "setengah_01": "bima_setengah.png#0",
+   "jalan8_02": "bima_jalan8.png#1",
+   "setengah_02": "bima_setengah.png#1",
+   "jalan8_03": "bima_jalan8.png#2",
+   "setengah_03": "bima_setengah.png#2",
+   "jalan8_04": "bima_jalan8.png#3",
+   "setengah_04": "bima_setengah.png#3",
+   "jalan8_05": "bima_jalan8.png#4",
+   "setengah_05": "bima_setengah.png#4",
+   "jalan8_06": "bima_jalan8.png#5",
+   "setengah_06": "bima_setengah.png#5",
+   "jalan8_07": "bima_jalan8.png#6",
+   "setengah_07": "bima_setengah.png#6",
+   "jalan8_08": "bima_jalan8.png#7",
+   "setengah_08": "bima_setengah.png#7",
+   "pose_duduk_bicara_v2": "bima_pose_duduk_bicara_v2.png",
+   "pose_duduk_santai_v2": "bima_pose_duduk_santai_v2.png",
+   "pose_duduk_tertawa": "bima_pose_duduk_tertawa.png",
+   "pose_setengah_garuk_kepala": "bima_pose_setengah_garuk_kepala.png",
+   "pose_setengah_mata_pejam_01": "bima_pose_setengah_mata_pejam_01.png",
+   "pose_setengah_mata_pejam_02": "bima_pose_setengah_mata_pejam_02.png",
+   "pose_setengah_melambai": "bima_pose_setengah_melambai.png",
+   "pose_setengah_pinggang": "bima_pose_setengah_pinggang.png"
   },
   "wajah": {
    "bicara_kaget": "bima_wajah_bicara_kaget.png",
@@ -1257,9 +1281,35 @@
    "terbuka": "bima_kedip.png#0",
    "setengah": "bima_kedip.png#1",
    "tertutup": "bima_kedip.png#2",
-   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+   "urutan_halus": [
+    "bima_kedip8.png#0",
+    "bima_kedip8.png#1",
+    "bima_kedip8.png#2",
+    "bima_kedip8.png#3",
+    "bima_kedip8.png#4",
+    "bima_kedip8.png#5",
+    "bima_kedip8.png#6",
+    "bima_kedip8.png#7"
+   ],
+   "catatan": "Frame persegi 1248 (bust, tepi bawah = lantai) seperti _kepala. Di state: {\"sprite\":\"<id>_kedip8.png#0\",\"blink_seq\":[urutan_halus]} untuk kedip 8 langkah halus, atau blink:[#1,#2] untuk 3 langkah."
   },
-  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_santai=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_santai=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut.",
+  "kepala_bicara": {
+   "visemes": [
+    "bima_kepala_bicara.png#0",
+    "bima_kepala_bicara.png#1",
+    "bima_kepala_bicara.png#2",
+    "bima_kepala_bicara.png#3",
+    "bima_kepala_bicara.png#4",
+    "bima_kepala_bicara.png#5",
+    "bima_kepala_bicara.png#6",
+    "bima_kepala_bicara.png#7"
+   ],
+   "urutan": "0 diam (M/B/P) | 1 L/T/D/N (sedikit terbuka) | 2 A | 3 E/I | 4 O | 5 U/W | 6 F/V | 7 Sh/Ch/J",
+   "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
+  },
+  "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
  },
  "arga": {
   "nama": "Arga",
@@ -1291,7 +1341,31 @@
    "pose_tangan_kerah": "arga_pose_tangan_kerah.png",
    "pose_tegak": "arga_pose_tegak.png",
    "pose_duduk_bicara": "arga_pose_duduk_bicara.png",
-   "pose_duduk_mendengar": "arga_pose_duduk_mendengar.png"
+   "pose_duduk_mendengar": "arga_pose_duduk_mendengar.png",
+   "jalan8_01": "arga_jalan8.png#0",
+   "setengah_01": "arga_setengah.png#0",
+   "jalan8_02": "arga_jalan8.png#1",
+   "setengah_02": "arga_setengah.png#1",
+   "jalan8_03": "arga_jalan8.png#2",
+   "setengah_03": "arga_setengah.png#2",
+   "jalan8_04": "arga_jalan8.png#3",
+   "setengah_04": "arga_setengah.png#3",
+   "jalan8_05": "arga_jalan8.png#4",
+   "setengah_05": "arga_setengah.png#4",
+   "jalan8_06": "arga_jalan8.png#5",
+   "setengah_06": "arga_setengah.png#5",
+   "jalan8_07": "arga_jalan8.png#6",
+   "setengah_07": "arga_setengah.png#6",
+   "jalan8_08": "arga_jalan8.png#7",
+   "setengah_08": "arga_setengah.png#7",
+   "pose_berdiri_01": "arga_pose_berdiri_01.png",
+   "pose_berdiri_02": "arga_pose_berdiri_02.png",
+   "pose_berdiri_03": "arga_pose_berdiri_03.png",
+   "pose_duduk_bicara_a": "arga_pose_duduk_bicara_a.png",
+   "pose_duduk_bicara_b": "arga_pose_duduk_bicara_b.png",
+   "pose_duduk_mendengar_v2": "arga_pose_duduk_mendengar_v2.png",
+   "pose_garuk_kepala": "arga_pose_garuk_kepala.png",
+   "pose_tangan_bersilang_v2": "arga_pose_tangan_bersilang_v2.png"
   },
   "wajah": {
    "berpikir": "arga_wajah_berpikir.png",
@@ -1318,9 +1392,35 @@
    "terbuka": "arga_kedip.png#0",
    "setengah": "arga_kedip.png#1",
    "tertutup": "arga_kedip.png#2",
-   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+   "urutan_halus": [
+    "arga_kedip8.png#0",
+    "arga_kedip8.png#1",
+    "arga_kedip8.png#2",
+    "arga_kedip8.png#3",
+    "arga_kedip8.png#4",
+    "arga_kedip8.png#5",
+    "arga_kedip8.png#6",
+    "arga_kedip8.png#7"
+   ],
+   "catatan": "Frame persegi 1248 (bust, tepi bawah = lantai) seperti _kepala. Di state: {\"sprite\":\"<id>_kedip8.png#0\",\"blink_seq\":[urutan_halus]} untuk kedip 8 langkah halus, atau blink:[#1,#2] untuk 3 langkah."
   },
-  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_mendengar=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_bicara=kiri, duduk_mendengar=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut.",
+  "kepala_bicara": {
+   "visemes": [
+    "arga_kepala_bicara.png#0",
+    "arga_kepala_bicara.png#1",
+    "arga_kepala_bicara.png#2",
+    "arga_kepala_bicara.png#3",
+    "arga_kepala_bicara.png#4",
+    "arga_kepala_bicara.png#5",
+    "arga_kepala_bicara.png#6",
+    "arga_kepala_bicara.png#7"
+   ],
+   "urutan": "0 diam (M/B/P) | 1 L/T/D/N (sedikit terbuka) | 2 A | 3 E/I | 4 O | 5 U/W | 6 F/V | 7 Sh/Ch/J",
+   "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
+  },
+  "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1352,7 +1452,31 @@
    "pose_tangan_bertaut": "naya_pose_tangan_bertaut.png",
    "pose_tas": "naya_pose_tas.png",
    "pose_duduk_melamar": "naya_pose_duduk_melamar.png",
-   "pose_duduk_tenang": "naya_pose_duduk_tenang.png"
+   "pose_duduk_tenang": "naya_pose_duduk_tenang.png",
+   "jalan8_01": "naya_jalan8.png#0",
+   "setengah_01": "naya_setengah.png#0",
+   "jalan8_02": "naya_jalan8.png#1",
+   "setengah_02": "naya_setengah.png#1",
+   "jalan8_03": "naya_jalan8.png#2",
+   "setengah_03": "naya_setengah.png#2",
+   "jalan8_04": "naya_jalan8.png#3",
+   "setengah_04": "naya_setengah.png#3",
+   "jalan8_05": "naya_jalan8.png#4",
+   "setengah_05": "naya_setengah.png#4",
+   "jalan8_06": "naya_jalan8.png#5",
+   "setengah_06": "naya_setengah.png#5",
+   "jalan8_07": "naya_jalan8.png#6",
+   "setengah_07": "naya_setengah.png#6",
+   "jalan8_08": "naya_jalan8.png#7",
+   "setengah_08": "naya_setengah.png#7",
+   "pose_duduk_bicara_meja": "naya_pose_duduk_bicara_meja.png",
+   "pose_duduk_melamar_meja": "naya_pose_duduk_melamar_meja.png",
+   "pose_duduk_tenang_v2": "naya_pose_duduk_tenang_v2.png",
+   "pose_setengah_berpikir": "naya_pose_setengah_berpikir.png",
+   "pose_setengah_mata_pejam_01": "naya_pose_setengah_mata_pejam_01.png",
+   "pose_setengah_mata_pejam_02": "naya_pose_setengah_mata_pejam_02.png",
+   "pose_setengah_tangan_bertaut": "naya_pose_setengah_tangan_bertaut.png",
+   "pose_setengah_tenang": "naya_pose_setengah_tenang.png"
   },
   "wajah": {
    "bicara_heran": "naya_wajah_bicara_heran.png",
@@ -1380,9 +1504,35 @@
    "terbuka": "naya_kedip.png#0",
    "setengah": "naya_kedip.png#1",
    "tertutup": "naya_kedip.png#2",
-   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
+   "urutan_halus": [
+    "naya_kedip8.png#0",
+    "naya_kedip8.png#1",
+    "naya_kedip8.png#2",
+    "naya_kedip8.png#3",
+    "naya_kedip8.png#4",
+    "naya_kedip8.png#5",
+    "naya_kedip8.png#6",
+    "naya_kedip8.png#7"
+   ],
+   "catatan": "Frame persegi 1248 (bust, tepi bawah = lantai) seperti _kepala. Di state: {\"sprite\":\"<id>_kedip8.png#0\",\"blink_seq\":[urutan_halus]} untuk kedip 8 langkah halus, atau blink:[#1,#2] untuk 3 langkah."
   },
-  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_melamar=kiri, duduk_tenang=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut."
+  "duduk": "pose duduk (kursi ikut di sprite), kaki di y=1191. Menghadap: duduk_melamar=kiri, duduk_tenang=kanan. Untuk dialog dua orang berhadapan: satu 'kiri', satu 'kanan', geser x. Skala duduk perkiraan (kepala ≈ sama dengan berdiri); sumber ±380 px jadi agak lembut.",
+  "kepala_bicara": {
+   "visemes": [
+    "naya_kepala_bicara.png#0",
+    "naya_kepala_bicara.png#1",
+    "naya_kepala_bicara.png#2",
+    "naya_kepala_bicara.png#3",
+    "naya_kepala_bicara.png#4",
+    "naya_kepala_bicara.png#5",
+    "naya_kepala_bicara.png#6",
+    "naya_kepala_bicara.png#7"
+   ],
+   "urutan": "0 diam (M/B/P) | 1 L/T/D/N (sedikit terbuka) | 2 A | 3 E/I | 4 O | 5 U/W | 6 F/V | 7 Sh/Ch/J",
+   "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
+  },
+  "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
  },
  "rini": {
   "nama": "Bu Rini",
@@ -1417,7 +1567,31 @@
    "pose_tangan_dada_ibu": "rini_pose_tangan_dada_ibu.png",
    "pose_tangan_terbuka_memohon": "rini_pose_tangan_terbuka_memohon.png",
    "jalan_samping_1": "rini_jalan_samping_1.png",
-   "jalan_samping_2": "rini_jalan_samping_2.png"
+   "jalan_samping_2": "rini_jalan_samping_2.png",
+   "jalan8_01": "rini_jalan8.png#0",
+   "setengah_01": "rini_setengah.png#0",
+   "jalan8_02": "rini_jalan8.png#1",
+   "setengah_02": "rini_setengah.png#1",
+   "jalan8_03": "rini_jalan8.png#2",
+   "setengah_03": "rini_setengah.png#2",
+   "jalan8_04": "rini_jalan8.png#3",
+   "setengah_04": "rini_setengah.png#3",
+   "jalan8_05": "rini_jalan8.png#4",
+   "setengah_05": "rini_setengah.png#4",
+   "jalan8_06": "rini_jalan8.png#5",
+   "setengah_06": "rini_setengah.png#5",
+   "jalan8_07": "rini_jalan8.png#6",
+   "setengah_07": "rini_setengah.png#6",
+   "jalan8_08": "rini_jalan8.png#7",
+   "setengah_08": "rini_setengah.png#7",
+   "pose_berdiri_bertaut": "rini_pose_berdiri_bertaut.png",
+   "pose_duduk_sofa_bicara_a": "rini_pose_duduk_sofa_bicara_a.png",
+   "pose_duduk_sofa_bicara_b": "rini_pose_duduk_sofa_bicara_b.png",
+   "pose_duduk_sofa_tenang": "rini_pose_duduk_sofa_tenang.png",
+   "pose_mata_pejam_01": "rini_pose_mata_pejam_01.png",
+   "pose_mata_pejam_02": "rini_pose_mata_pejam_02.png",
+   "pose_pegang_cangkir_v2": "rini_pose_pegang_cangkir_v2.png",
+   "pose_tangan_dada_v2": "rini_pose_tangan_dada_v2.png"
   },
   "wajah": {
    "cemas": "rini_wajah_cemas.png",
@@ -1438,8 +1612,34 @@
    "terbuka": "rini_kedip.png#0",
    "setengah": "rini_kedip.png#1",
    "tertutup": "rini_kedip.png#2",
-   "catatan": "3 frame bust (lebar sama, bagian atas dada). Kedip: terbuka→setengah→tertutup→setengah→terbuka ~0.15 dtk, tiap 3-5 dtk, pada shot bust. Belum ada kedip untuk badan penuh."
-  }
+   "urutan_halus": [
+    "rini_kedip8.png#0",
+    "rini_kedip8.png#1",
+    "rini_kedip8.png#2",
+    "rini_kedip8.png#3",
+    "rini_kedip8.png#4",
+    "rini_kedip8.png#5",
+    "rini_kedip8.png#6",
+    "rini_kedip8.png#7"
+   ],
+   "catatan": "Frame persegi 1248 (bust, tepi bawah = lantai) seperti _kepala. Di state: {\"sprite\":\"<id>_kedip8.png#0\",\"blink_seq\":[urutan_halus]} untuk kedip 8 langkah halus, atau blink:[#1,#2] untuk 3 langkah."
+  },
+  "kepala_bicara": {
+   "visemes": [
+    "rini_kepala_bicara.png#0",
+    "rini_kepala_bicara.png#1",
+    "rini_kepala_bicara.png#2",
+    "rini_kepala_bicara.png#3",
+    "rini_kepala_bicara.png#4",
+    "rini_kepala_bicara.png#5",
+    "rini_kepala_bicara.png#6",
+    "rini_kepala_bicara.png#7"
+   ],
+   "urutan": "0 diam (M/B/P) | 1 L/T/D/N (sedikit terbuka) | 2 A | 3 E/I | 4 O | 5 U/W | 6 F/V | 7 Sh/Ch/J",
+   "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
+  },
+  "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
  },
  "kotak_cincin": {
   "nama": "Kotak cincin lamaran (properti kunci)",
