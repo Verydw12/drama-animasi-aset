@@ -1309,7 +1309,38 @@
    "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
   },
   "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
-  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam.",
+  "kepala_bicara12": {
+   "frame": {
+    "rest": "bima_kepala_bicara12.png#0",
+    "a": "bima_kepala_bicara12.png#1",
+    "e": "bima_kepala_bicara12.png#2",
+    "o": "bima_kepala_bicara12.png#3",
+    "u": "bima_kepala_bicara12.png#4",
+    "fv": "bima_kepala_bicara12.png#5",
+    "ltdn": "bima_kepala_bicara12.png#6",
+    "sz": "bima_kepala_bicara12.png#7",
+    "chj": "bima_kepala_bicara12.png#8",
+    "rgk": "bima_kepala_bicara12.png#9",
+    "tertawa": "bima_kepala_bicara12.png#10",
+    "kaget": "bima_kepala_bicara12.png#11"
+   },
+   "visemes_siap_pakai": [
+    "bima_kepala_bicara12.png#0",
+    "bima_kepala_bicara12.png#6",
+    "bima_kepala_bicara12.png#1",
+    "bima_kepala_bicara12.png#2",
+    "bima_kepala_bicara12.png#3",
+    "bima_kepala_bicara12.png#4",
+    "bima_kepala_bicara12.png#9",
+    "bima_kepala_bicara12.png#8",
+    "bima_kepala_bicara12.png#7",
+    "bima_kepala_bicara12.png#5",
+    "bima_kepala_bicara12.png#10"
+   ],
+   "napas_kaget": "bima_kepala_bicara12.png#11",
+   "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, tertawa, kaget) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
+  }
  },
  "arga": {
   "nama": "Arga",
@@ -1420,7 +1451,38 @@
    "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
   },
   "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
-  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam.",
+  "kepala_bicara12": {
+   "frame": {
+    "rest": "arga_kepala_bicara12.png#0",
+    "a": "arga_kepala_bicara12.png#1",
+    "e": "arga_kepala_bicara12.png#2",
+    "o": "arga_kepala_bicara12.png#3",
+    "u": "arga_kepala_bicara12.png#4",
+    "fv": "arga_kepala_bicara12.png#5",
+    "ltdn": "arga_kepala_bicara12.png#6",
+    "sz": "arga_kepala_bicara12.png#7",
+    "chj": "arga_kepala_bicara12.png#8",
+    "rgk": "arga_kepala_bicara12.png#9",
+    "talk_smile": "arga_kepala_bicara12.png#10",
+    "napas": "arga_kepala_bicara12.png#11"
+   },
+   "visemes_siap_pakai": [
+    "arga_kepala_bicara12.png#0",
+    "arga_kepala_bicara12.png#6",
+    "arga_kepala_bicara12.png#1",
+    "arga_kepala_bicara12.png#2",
+    "arga_kepala_bicara12.png#3",
+    "arga_kepala_bicara12.png#4",
+    "arga_kepala_bicara12.png#9",
+    "arga_kepala_bicara12.png#8",
+    "arga_kepala_bicara12.png#7",
+    "arga_kepala_bicara12.png#5",
+    "arga_kepala_bicara12.png#10"
+   ],
+   "napas_kaget": "arga_kepala_bicara12.png#11",
+   "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, talk smile, napas) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
+  }
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1532,7 +1594,38 @@
    "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
   },
   "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
-  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam.",
+  "kepala_bicara12": {
+   "frame": {
+    "rest": "naya_kepala_bicara12.png#0",
+    "a": "naya_kepala_bicara12.png#1",
+    "e": "naya_kepala_bicara12.png#2",
+    "o": "naya_kepala_bicara12.png#3",
+    "u": "naya_kepala_bicara12.png#4",
+    "fv": "naya_kepala_bicara12.png#5",
+    "ltdn": "naya_kepala_bicara12.png#6",
+    "sz": "naya_kepala_bicara12.png#7",
+    "chj": "naya_kepala_bicara12.png#8",
+    "rgk": "naya_kepala_bicara12.png#9",
+    "talk_smile": "naya_kepala_bicara12.png#10",
+    "napas": "naya_kepala_bicara12.png#11"
+   },
+   "visemes_siap_pakai": [
+    "naya_kepala_bicara12.png#0",
+    "naya_kepala_bicara12.png#6",
+    "naya_kepala_bicara12.png#1",
+    "naya_kepala_bicara12.png#2",
+    "naya_kepala_bicara12.png#3",
+    "naya_kepala_bicara12.png#4",
+    "naya_kepala_bicara12.png#9",
+    "naya_kepala_bicara12.png#8",
+    "naya_kepala_bicara12.png#7",
+    "naya_kepala_bicara12.png#5",
+    "naya_kepala_bicara12.png#10"
+   ],
+   "napas_kaget": "naya_kepala_bicara12.png#11",
+   "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, talk smile, napas) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
+  }
  },
  "rini": {
   "nama": "Bu Rini",
