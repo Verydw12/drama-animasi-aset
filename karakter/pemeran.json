@@ -1355,7 +1355,33 @@
    "tertawa": "mulut34/bima_mulut34_tertawa.png",
    "u": "mulut34/bima_mulut34_u.png"
   },
-  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk).",
+  "setengah_bicara": {
+   "file": "bima_setengah_bicara.png",
+   "lebar_frame": 832,
+   "jumlah": 12,
+   "urutan": [
+    "rest",
+    "a",
+    "e",
+    "o",
+    "u",
+    "fv",
+    "ltdn",
+    "sz",
+    "chj",
+    "rgk",
+    "talk_smile",
+    "napas"
+   ],
+   "catatan": "Badan setengah (pinggang ke atas), kepala sama persis dengan _setengah.png; mulut sudah ditempel. PAKAI INI untuk shot bicara, bukan _kepala_bicara (bust terpotong lurus di bawah)."
+  },
+  "setengah_mata8": {
+   "file": "bima_setengah_mata8.png",
+   "lebar_frame": 832,
+   "jumlah": 8,
+   "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  }
  },
  "arga": {
   "nama": "Arga",
@@ -1512,7 +1538,33 @@
    "talk_smile": "mulut34/arga_mulut34_talk_smile.png",
    "u": "mulut34/arga_mulut34_u.png"
   },
-  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk).",
+  "setengah_bicara": {
+   "file": "arga_setengah_bicara.png",
+   "lebar_frame": 832,
+   "jumlah": 12,
+   "urutan": [
+    "rest",
+    "a",
+    "e",
+    "o",
+    "u",
+    "fv",
+    "ltdn",
+    "sz",
+    "chj",
+    "rgk",
+    "talk_smile",
+    "napas"
+   ],
+   "catatan": "Badan setengah (pinggang ke atas), kepala sama persis dengan _setengah.png; mulut sudah ditempel. PAKAI INI untuk shot bicara, bukan _kepala_bicara (bust terpotong lurus di bawah)."
+  },
+  "setengah_mata8": {
+   "file": "arga_setengah_mata8.png",
+   "lebar_frame": 832,
+   "jumlah": 8,
+   "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  }
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1670,7 +1722,33 @@
    "talk_smile": "mulut34/naya_mulut34_talk_smile.png",
    "u": "mulut34/naya_mulut34_u.png"
   },
-  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk).",
+  "setengah_bicara": {
+   "file": "naya_setengah_bicara.png",
+   "lebar_frame": 832,
+   "jumlah": 12,
+   "urutan": [
+    "rest",
+    "a",
+    "e",
+    "o",
+    "u",
+    "fv",
+    "ltdn",
+    "sz",
+    "chj",
+    "rgk",
+    "talk_smile",
+    "napas"
+   ],
+   "catatan": "Badan setengah (pinggang ke atas), kepala sama persis dengan _setengah.png; mulut sudah ditempel. PAKAI INI untuk shot bicara, bukan _kepala_bicara (bust terpotong lurus di bawah)."
+  },
+  "setengah_mata8": {
+   "file": "naya_setengah_mata8.png",
+   "lebar_frame": 832,
+   "jumlah": 8,
+   "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  }
  },
  "rini": {
   "nama": "Bu Rini",
@@ -1792,7 +1870,29 @@
    "talk_smile": "mulut34/rini_mulut34_talk_smile.png",
    "u": "mulut34/rini_mulut34_u.png"
   },
-  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk).",
+  "setengah_bicara": {
+   "file": "rini_setengah_bicara.png",
+   "lebar_frame": 832,
+   "jumlah": 8,
+   "urutan": [
+    "rest",
+    "LTDN",
+    "A",
+    "EI",
+    "O",
+    "UW",
+    "FV",
+    "SHCHJ"
+   ],
+   "catatan": "Badan setengah (pinggang ke atas), kepala sama persis dengan _setengah.png; mulut sudah ditempel. PAKAI INI untuk shot bicara, bukan _kepala_bicara (bust terpotong lurus di bawah)."
+  },
+  "setengah_mata8": {
+   "file": "rini_setengah_mata8.png",
+   "lebar_frame": 832,
+   "jumlah": 8,
+   "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  }
  },
  "kotak_cincin": {
   "nama": "Kotak cincin lamaran (properti kunci)",
