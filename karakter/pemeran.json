@@ -1381,6 +1381,34 @@
    "lebar_frame": 832,
    "jumlah": 8,
    "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  },
+  "setengah2": {
+   "lip8": {
+    "file": "bima_setengah2_lip8.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   },
+   "poses": {
+    "berdiri_ramah": "bima_setengah2_berdiri_ramah.png",
+    "menunjuk_senang": "bima_setengah2_menunjuk_senang.png",
+    "tertawa_pegang_perut": "bima_setengah2_tertawa_pegang_perut.png",
+    "garuk_kepala_bingung": "bima_setengah2_garuk_kepala_bingung.png",
+    "bertumpu_meja_kaget": "bima_setengah2_bertumpu_meja_kaget.png",
+    "melambai_senang": "bima_setengah2_melambai_senang.png",
+    "melambai_samping": "bima_setengah2_melambai_samping.png",
+    "tangan_terangkat_kaget": "bima_setengah2_tangan_terangkat_kaget.png"
+   },
+   "catatan": "Badan setengah, kepala disejajarkan dengan _setengah.png (skala+posisi kepala cocok). Lip-sync ASLI per frame (bukan tempelan mulut). Tanpa kedip: pakai blink biasa hanya pada _setengah.png lama atau kirim sheet kedip setengah badan. Potongan bawah lurus (pinggang): tutup dengan meja/tepi frame."
   }
  },
  "arga": {
@@ -1564,6 +1592,57 @@
    "lebar_frame": 832,
    "jumlah": 8,
    "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  },
+  "setengah2": {
+   "lip8": {
+    "file": "arga_setengah2_lip8.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   },
+   "poses": {
+    "berdiri_netral": "arga_setengah2_berdiri_netral.png",
+    "duduk_santai": "arga_setengah2_duduk_santai.png",
+    "bicara_tangan_kanan": "arga_setengah2_bicara_tangan_kanan.png",
+    "kaget_tangan_terbuka": "arga_setengah2_kaget_tangan_terbuka.png",
+    "berpikir_dagu": "arga_setengah2_berpikir_dagu.png",
+    "tangan_bersilang": "arga_setengah2_tangan_bersilang.png",
+    "garuk_leher": "arga_setengah2_garuk_leher.png",
+    "menunjuk": "arga_setengah2_menunjuk.png",
+    "tangan_dada": "arga_setengah2_tangan_dada.png",
+    "sedih_menunduk": "arga_setengah2_sedih_menunduk.png",
+    "garuk_kepala_bingung": "arga_setengah2_garuk_kepala_bingung.png",
+    "tangan_pinggang_bicara": "arga_setengah2_tangan_pinggang_bicara.png",
+    "menunjuk_kesal": "arga_setengah2_menunjuk_kesal.png",
+    "senyum_tenang": "arga_setengah2_senyum_tenang.png",
+    "tangan_terbuka_ragu": "arga_setengah2_tangan_terbuka_ragu.png",
+    "bertumpu_meja": "arga_setengah2_bertumpu_meja.png"
+   },
+   "catatan": "Badan setengah, kepala disejajarkan dengan _setengah.png (skala+posisi kepala cocok). Lip-sync ASLI per frame (bukan tempelan mulut). Tanpa kedip: pakai blink biasa hanya pada _setengah.png lama atau kirim sheet kedip setengah badan. Potongan bawah lurus (pinggang): tutup dengan meja/tepi frame. Arga: lip8b = take ke-2 (ekspresi sedikit berbeda).",
+   "lip8b": {
+    "file": "arga_setengah2_lip8b.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   }
   }
  },
  "naya": {
@@ -1748,6 +1827,57 @@
    "lebar_frame": 832,
    "jumlah": 8,
    "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  },
+  "setengah2": {
+   "lip8": {
+    "file": "naya_setengah2_lip8.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   },
+   "poses": {
+    "tenang": "naya_setengah2_tenang.png",
+    "datang_menyapa": "naya_setengah2_datang_menyapa.png",
+    "duduk_serius": "naya_setengah2_duduk_serius.png",
+    "menjelaskan": "naya_setengah2_menjelaskan.png",
+    "gugup": "naya_setengah2_gugup.png",
+    "melamar_kotak_cincin": "naya_setengah2_melamar_kotak_cincin.png",
+    "emosi_tangan_dada": "naya_setengah2_emosi_tangan_dada.png",
+    "memohon": "naya_setengah2_memohon.png",
+    "tenang_bicara": "naya_setengah2_tenang_bicara.png",
+    "datang_menyapa_bicara": "naya_setengah2_datang_menyapa_bicara.png",
+    "duduk_serius_bicara": "naya_setengah2_duduk_serius_bicara.png",
+    "menjelaskan_bicara": "naya_setengah2_menjelaskan_bicara.png",
+    "gugup_bicara": "naya_setengah2_gugup_bicara.png",
+    "melamar_bicara": "naya_setengah2_melamar_bicara.png",
+    "emosi_bicara": "naya_setengah2_emosi_bicara.png",
+    "memohon_bicara": "naya_setengah2_memohon_bicara.png"
+   },
+   "catatan": "Badan setengah, kepala disejajarkan dengan _setengah.png (skala+posisi kepala cocok). Lip-sync ASLI per frame (bukan tempelan mulut). Tanpa kedip: pakai blink biasa hanya pada _setengah.png lama atau kirim sheet kedip setengah badan. Potongan bawah lurus (pinggang): tutup dengan meja/tepi frame. Naya: lip8 = baris ke-2 sheet (badan konsisten); lip8b = baris 1, frame ke-2 (A) badannya beda pose.",
+   "lip8b": {
+    "file": "naya_setengah2_lip8b.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   }
   }
  },
  "rini": {
@@ -1892,6 +2022,34 @@
    "lebar_frame": 832,
    "jumlah": 8,
    "catatan": "Kedip 8 langkah di badan setengah; pakai blink_seq."
+  },
+  "setengah2": {
+   "lip8": {
+    "file": "rini_setengah2_lip8.png",
+    "lebar_frame": 832,
+    "jumlah": 8,
+    "urutan": [
+     "rest",
+     "a",
+     "e",
+     "o",
+     "u",
+     "fv",
+     "ltdn",
+     "sz"
+    ]
+   },
+   "poses": {
+    "berdiri_bertaut": "rini_setengah2_berdiri_bertaut.png",
+    "mendengar_hangat": "rini_setengah2_mendengar_hangat.png",
+    "menasihati": "rini_setengah2_menasihati.png",
+    "menyuguh_teh": "rini_setengah2_menyuguh_teh.png",
+    "cemas_ibu": "rini_setengah2_cemas_ibu.png",
+    "menenangkan": "rini_setengah2_menenangkan.png",
+    "berdoa_bersyukur": "rini_setengah2_berdoa_bersyukur.png",
+    "empati_tangan_dada": "rini_setengah2_empati_tangan_dada.png"
+   },
+   "catatan": "Badan setengah, kepala disejajarkan dengan _setengah.png (skala+posisi kepala cocok). Lip-sync ASLI per frame (bukan tempelan mulut). Tanpa kedip: pakai blink biasa hanya pada _setengah.png lama atau kirim sheet kedip setengah badan. Potongan bawah lurus (pinggang): tutup dengan meja/tepi frame."
   }
  },
  "kotak_cincin": {
