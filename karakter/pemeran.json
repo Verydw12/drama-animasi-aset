@@ -1340,7 +1340,22 @@
    ],
    "napas_kaget": "bima_kepala_bicara12.png#11",
    "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, tertawa, kaget) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
-  }
+  },
+  "mulut34": {
+   "a": "mulut34/bima_mulut34_a.png",
+   "chj": "mulut34/bima_mulut34_chj.png",
+   "e": "mulut34/bima_mulut34_e.png",
+   "fv": "mulut34/bima_mulut34_fv.png",
+   "kaget": "mulut34/bima_mulut34_kaget.png",
+   "ltdn": "mulut34/bima_mulut34_ltdn.png",
+   "o": "mulut34/bima_mulut34_o.png",
+   "rest": "mulut34/bima_mulut34_rest.png",
+   "rgk": "mulut34/bima_mulut34_rgk.png",
+   "sz": "mulut34/bima_mulut34_sz.png",
+   "tertawa": "mulut34/bima_mulut34_tertawa.png",
+   "u": "mulut34/bima_mulut34_u.png"
+  },
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
  },
  "arga": {
   "nama": "Arga",
@@ -1482,7 +1497,22 @@
    ],
    "napas_kaget": "arga_kepala_bicara12.png#11",
    "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, talk smile, napas) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
-  }
+  },
+  "mulut34": {
+   "a": "mulut34/arga_mulut34_a.png",
+   "chj": "mulut34/arga_mulut34_chj.png",
+   "e": "mulut34/arga_mulut34_e.png",
+   "fv": "mulut34/arga_mulut34_fv.png",
+   "ltdn": "mulut34/arga_mulut34_ltdn.png",
+   "napas": "mulut34/arga_mulut34_napas.png",
+   "o": "mulut34/arga_mulut34_o.png",
+   "rest": "mulut34/arga_mulut34_rest.png",
+   "rgk": "mulut34/arga_mulut34_rgk.png",
+   "sz": "mulut34/arga_mulut34_sz.png",
+   "talk_smile": "mulut34/arga_mulut34_talk_smile.png",
+   "u": "mulut34/arga_mulut34_u.png"
+  },
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
  },
  "naya": {
   "nama": "Naya (dewasa, cerita cinta — BUKAN Nayla si anak)",
@@ -1625,7 +1655,22 @@
    ],
    "napas_kaget": "naya_kepala_bicara12.png#11",
    "catatan": "12 bentuk mulut fonetik (rest/M/B/P, A, E/I, O, U/W, F/V, L/T/D/N, S/Z/TS, CH/J/SH, R/GK/K, talk smile, napas) ditempel ke bust yang sama (frame persegi 1248, bahu terlihat). Pakai visemes_siap_pakai di state 'visemes' dengan speech+audio; frame napas/kaget untuk jeda tarik napas. Panel mulut asli ada di karakter/mulut/."
-  }
+  },
+  "mulut34": {
+   "a": "mulut34/naya_mulut34_a.png",
+   "chj": "mulut34/naya_mulut34_chj.png",
+   "e": "mulut34/naya_mulut34_e.png",
+   "fv": "mulut34/naya_mulut34_fv.png",
+   "ltdn": "mulut34/naya_mulut34_ltdn.png",
+   "napas": "mulut34/naya_mulut34_napas.png",
+   "o": "mulut34/naya_mulut34_o.png",
+   "rest": "mulut34/naya_mulut34_rest.png",
+   "rgk": "mulut34/naya_mulut34_rgk.png",
+   "sz": "mulut34/naya_mulut34_sz.png",
+   "talk_smile": "mulut34/naya_mulut34_talk_smile.png",
+   "u": "mulut34/naya_mulut34_u.png"
+  },
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
  },
  "rini": {
   "nama": "Bu Rini",
@@ -1732,7 +1777,22 @@
    "catatan": "Frame persegi 1248, bust dengan bahu. Pakai di state: {\"sprite\":..#0,\"visemes\":[8 frame ini]} dengan speech+audio untuk lip-sync halus."
   },
   "jalan8": "jalan8_01..08 menghadap KANAN, siklus 8 frame (frame 3 & 7 posisi lewat). Lebih halus dari jalan_01..06; cycle_fps ±12.",
-  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam."
+  "setengah": "setengah_01..08 = badan dari kepala sampai pinggang (frame 832x1248, kepala sejajar dengan sprite berdiri, tepi bawah terpotong di pinggang). Pakai dengan zoom kamera supaya tepi bawah di luar layar, jangan jadi 'kepala melayang'. Isi: ekspresi dan gestur bicara beragam.",
+  "mulut34": {
+   "a": "mulut34/rini_mulut34_a.png",
+   "chj": "mulut34/rini_mulut34_chj.png",
+   "e": "mulut34/rini_mulut34_e.png",
+   "fv": "mulut34/rini_mulut34_fv.png",
+   "khawatir": "mulut34/rini_mulut34_khawatir.png",
+   "ltdn": "mulut34/rini_mulut34_ltdn.png",
+   "o": "mulut34/rini_mulut34_o.png",
+   "rest": "mulut34/rini_mulut34_rest.png",
+   "rgk": "mulut34/rini_mulut34_rgk.png",
+   "sz": "mulut34/rini_mulut34_sz.png",
+   "talk_smile": "mulut34/rini_mulut34_talk_smile.png",
+   "u": "mulut34/rini_mulut34_u.png"
+  },
+  "mulut34_catatan": "Panel mulut sudut 3/4 (nose-to-chin) untuk wajah menyerong. Belum ditempel ke sprite karena belum ada bust 3/4 untuk dicocokkan; untuk wajah depan pakai kepala_bicara12 (Rini: kepala_bicara 8 bentuk)."
  },
  "kotak_cincin": {
   "nama": "Kotak cincin lamaran (properti kunci)",
