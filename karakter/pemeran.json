@@ -2061,5 +2061,56 @@
    "buka_cincin": "properti_kotak_cincin_buka_cincin.png"
   },
   "catatan": "Lebar 520 px (bukan canvas 832x1248). Untuk inset close-up pakai adegan/adegan_cincin_buka_closeup.jpg, adegan_cincin_tutup_meja_tangan.jpg, adegan_cincin_dibuka_tangan.jpg."
+ },
+ "broto": {
+  "nama": "Pak Broto",
+  "skala": 1.04,
+  "sprite": {
+   "netral_tutup": "broto_netral_tutup.png",
+   "netral_buka": "broto_netral_buka.png",
+   "setengah_tutup": "broto_setengah_tutup.png",
+   "setengah_buka": "broto_setengah_buka.png",
+   "depan_01": "broto_depan6.png#0",
+   "depan_02": "broto_depan6.png#1",
+   "depan_03": "broto_depan6.png#2",
+   "depan_04": "broto_depan6.png#3",
+   "depan_05": "broto_depan6.png#4",
+   "depan_06": "broto_depan6.png#5",
+   "sabuk_01": "broto_sabuk6.png#0",
+   "sabuk_02": "broto_sabuk6.png#1",
+   "sabuk_03": "broto_sabuk6.png#2",
+   "sabuk_04": "broto_sabuk6.png#3",
+   "sabuk_05": "broto_sabuk6.png#4",
+   "sabuk_06": "broto_sabuk6.png#5",
+   "jalan_01": "broto_jalan.png#0",
+   "jalan_02": "broto_jalan.png#1",
+   "jalan_03": "broto_jalan.png#2",
+   "jalan_04": "broto_jalan.png#3",
+   "jalan_05": "broto_jalan.png#4",
+   "jalan_06": "broto_jalan.png#5",
+   "sinis_bersilang": "broto_sinis_bersilang.png",
+   "mengeluh": "broto_mengeluh.png",
+   "cemberut_pinggang": "broto_cemberut_pinggang.png",
+   "angkat_tangan": "broto_angkat_tangan.png",
+   "pusing": "broto_pusing.png",
+   "menolak": "broto_menolak.png",
+   "marah_menunjuk": "broto_marah_menunjuk.png",
+   "marah_teriak": "broto_marah_teriak.png",
+   "marah_maju": "broto_marah_maju.png",
+   "marah_protes": "broto_marah_protes.png",
+   "marah_geram": "broto_marah_geram.png",
+   "marah_menunjuk_pinggang": "broto_marah_menunjuk_pinggang.png"
+  },
+  "pasangan_mulut": [
+   [
+    "broto_netral_tutup.png",
+    "broto_netral_buka.png"
+   ],
+   [
+    "broto_setengah_tutup.png",
+    "broto_setengah_buka.png"
+   ]
+  ],
+  "catatan": "Tetangga sombong, batik merah marun, kacamata, kumis, jam dan cincin emas. depan_01..06 = ekspresi/mulut berbeda (senyum, bicara, tertawa, kaget O, bicara senyum, tenang). sabuk_01..06 = versi bersabuk, jangan dicampur dengan depan/netral dalam satu shot. jalan_01..06 = siklus jalan. setengah_* = setengah badan resolusi besar (skala berbeda dari sprite berdiri)."
  }
 }
